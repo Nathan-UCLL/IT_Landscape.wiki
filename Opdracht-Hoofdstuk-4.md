@@ -44,12 +44,16 @@ volumes:
 <img width="958" height="425" alt="HelloWorld" src="https://github.com/user-attachments/assets/49f6556f-df09-4169-aba7-6ba44c28a130" />
 
 ## Mijn CV
+Ik heb gekozen voor WordPress omdat dit de enige CMS was dat ik kende. Ik wist er niet zo veel van en wou er graag wat meer over leren. Ook is het een van de populairste CMS ter wereld.
 
-voor het aanmaken van mijn webpagina heb ik eerst een thema gekozen. Daarna ben ik beginnen werken in de editor. Ik kon kiezen uit vershillende blokken (koptekst, paragraaf, afbeelding, ...). Eens de pagina klaar was moest ik enkel op publiceren klikken.
+De achterliggende programmeertaal van WordPress is PHP. Om de gegevens en instellingen op te slaan, maakt WordPress gebruik van MySQL
+
+voor het aanmaken van mijn webpagina heb ik eerst een thema gekozen. Daarna ben ik beginnen werken in de editor. Ik kon kiezen uit verschillende blokken (koptekst, paragraaf, afbeelding, ...). Eens de pagina klaar was moest ik enkel op publiceren klikken.
 
 <img width="537" height="413" alt="image" src="https://github.com/user-attachments/assets/3ae2c36c-ba9a-4346-ba4a-5c9d0d4c6a19" />
-<img width="216" height="345" alt="image" src="https://github.com/user-attachments/assets/4bcbcc98-92f0-4dd1-a90f-5bfb16a9ee17" />
+<img width="432" height="690" alt="image" src="https://github.com/user-attachments/assets/4bcbcc98-92f0-4dd1-a90f-5bfb16a9ee17" />
 <img width="327" height="340" alt="image" src="https://github.com/user-attachments/assets/45870958-e29b-48e5-b885-7bc7714ba100" />
 
 mijn cv
+
 <img width="412" height="847" alt="image" src="https://github.com/user-attachments/assets/1c704496-1c0d-4f22-95f6-053a2757c884" />
