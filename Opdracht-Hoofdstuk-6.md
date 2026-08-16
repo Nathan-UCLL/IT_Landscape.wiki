@@ -1,4 +1,4 @@
-# Opdracht Hoofdstuk 6
+# Databanken
 ## Inleiding tot MongoDB
 
 MongoDB is een opensource document georiënteerde databank. De documenten worden opgeslagen in een flexibele binaire JSON (BSON). Het is een relationele databank zonder ondersteuning van 'join' en het voldoet niet aan de ACID-regels. Het is een NoSQL databank.
