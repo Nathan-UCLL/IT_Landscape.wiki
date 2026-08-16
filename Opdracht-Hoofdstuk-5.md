@@ -1,4 +1,4 @@
-# Opdracht Hoofdstuk 5
+# Software Parafigma's
 ## Higher Order Functions
 ### isPrime
 
